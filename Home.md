@@ -1,6 +1,6 @@
 **What's oephys2nev**
 --- 
-Oephys2nev is a repository of matlab functions that written to convert .continuous format open ephys files
+oephys2nev is a repository of matlab functions that written to convert .continuous format open ephys files
 into a .nev format that can be opened by spike sorting programs like plexon offline sorter, spike2, or plexon offline sorter.
 
 **Requirements**
