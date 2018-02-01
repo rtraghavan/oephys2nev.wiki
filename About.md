@@ -14,8 +14,3 @@ into a .nev format that can be opened by spike sorting programs like plexon offl
 4. This repository. Clone or download the oephys2nev repository and add it to the matlab search path. In particular add the src directory. 
 
 This code is in part based on plx2nev written by [Matt Smith](http://www.smithlab.net)
-
-Author: Ramanujan Raghavan
-Version: 2.0
-Last updated: January 31,2017
-If you have issues, [let me know](https://github.com/rtraghavan/oephys2nev/issues)
